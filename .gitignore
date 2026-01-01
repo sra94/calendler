@@ -1,0 +1,27 @@
+# Intellij
+/.idea/
+/.run/
+/*.iml
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+venv/
+.env
+*.pyo
+*.pyd
+.cache/
+.mypy_cache/
+.pytest_cache/
+.tox/
+.coverage
+htmlcov/
+.DS_Store
+
+# Project files
+*.ics
